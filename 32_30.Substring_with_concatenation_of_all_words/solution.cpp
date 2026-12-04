@@ -16,7 +16,7 @@ public:
         for (const std::string& w : words) need[w]++;
         for (int offset = 0; offset < k; offset++) {
             std::unordered_map<std::string, int> window;
-            int left = 0 + offset;
+            int left = offset;
             int count = 0;
 
             for (int j = offset; j + k <= size; j += k) {
